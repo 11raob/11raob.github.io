@@ -1,0 +1,19 @@
+#baseURL = 'https://example.org/'
+#locale = 'en-us'
+#title = 'My New Hugo Project'
+
+# General site configuration
+baseURL = 'https://11raob.github.io/'
+locale = 'en-us'
+title = 'R Bennett | Portfolio'
+theme = 'hugo-book'
+
+enableGitInfo = true
+
+# Hugo Book configuration
+[params]
+  BookTheme = 'ayu-dark'  # Color scheme
+  BookToC = false  # Disable Table Of Contents
+  BookSection = 'docs'
+  BookSearch = true  # Enable site search
+  BookComments = false  # Disable comments

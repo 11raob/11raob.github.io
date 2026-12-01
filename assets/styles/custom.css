@@ -1,0 +1,94 @@
+/* 1. Portfolio colour palette */
+
+:root[data-theme="ayu-dark"] {
+    --body-background: #1f2430;
+    --body-font-color: #d9d7ce;
+    --color-link:      #73d0ff;
+
+    /* Portfolio-specific variables */
+    --portfolio-heading: #e6e1cf;
+    --portfolio-accent:  #ffcc66;
+    --portfolio-divider: #414858;
+}
+
+
+/* 2. Typography */
+
+body {
+    font-family: "Noto Sans", system-ui, sans-serif;
+    font-size: 1.125rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Roboto", system-ui, sans-serif;
+}
+
+code,
+pre,
+kbd,
+samp {
+    font-family: "Iosevka Fixed SS08", monospace;
+    font-weight: 500;
+}
+
+/* 3. Headings */
+
+.markdown h1,
+.markdown h2 {
+    color: var(--portfolio-heading);
+    font-weight: 700;
+}
+
+.markdown h1 {
+    font-size: 2rem;
+}
+
+.markdown h2 {
+    font-size: 1.5rem;
+}
+
+.markdown h3 {
+    color: var(--color-link);
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+/* 4. Technology labels (provisional) */
+
+.markdown em {
+    color: var(--portfolio-accent);
+    font-style: normal;
+    font-size: 1rem;
+}
+
+/* 5. Horizontal dividers */
+
+.markdown hr {
+    border: 0;
+    border-top: 1px solid var(--portfolio-divider);
+}
+
+/* 6. Portfolio project entries */
+
+.portfolio-project {
+    margin-inline-start: 1.5rem;
+    margin-top: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.markdown .portfolio-project h3 {
+    /* margin-inline-start: -0.75rem; */
+    margin-inline-start: -1.55rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.markdown .portfolio-project h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.portfolio-project p {
+    margin-top: 0.25rem;
+    margin-bottom: 0.25rem;
+}
