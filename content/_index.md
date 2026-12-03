@@ -9,7 +9,7 @@ title = "Portfolio"
 {{< project >}}
 ### [AsciiDoc KPart Viewer](/docs/software-engineering/asciidoc-kpart-viewer/)
 
-Native AsciiDoc document rendering within the KDE application ecosystem.
+Integrating AsciiDoc rendering into the KDE application ecosystem.
 
 *Linux · KDE · C++ · AsciiDoc*
 {{< /project >}}
