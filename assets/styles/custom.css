@@ -113,3 +113,13 @@ samp {
     font-size: 1rem;
     font-weight: 500;
 }
+
+/*  Commenting out this block in order to address later, time permitting
+ 9. Professional email address 
+
+.markdown a.portfolio-email {
+    font-family: "Iosevka Fixed SS08 Medium", monospace;
+    font-weight: 500;
+}
+
+*/
