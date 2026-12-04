@@ -19,7 +19,7 @@ Integrating AsciiDoc rendering into the KDE application ecosystem.
 ## Data Analysis & Visualization
 
 {{< project >}}
-### Childhood Mortality Analysis
+### [Childhood Mortality Analysis](/docs/data-analysis/childhood-mortality-r/)
 
 Statistical analysis and visualization of global childhood mortality data.
 
@@ -27,7 +27,7 @@ Statistical analysis and visualization of global childhood mortality data.
 {{< /project >}}
 
 {{< project >}}
-### Childhood Mortality Visualization
+### [Childhood Mortality Visualization](/docs/data-analysis/childhood-mortality-python/)
 
 Programmatic analysis and interactive data visualization.
 
