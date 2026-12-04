@@ -17,3 +17,7 @@ enableGitInfo = true
   BookSection = 'docs'
   BookSearch = true  # Enable site search
   BookComments = false  # Disable comments
+
+# Enable Mermaid and KaTeX rendering
+[markup.goldmark.renderer]
+  unsafe = true

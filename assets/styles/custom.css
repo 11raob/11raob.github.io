@@ -55,10 +55,14 @@ samp {
 
 /* 4. Technology labels (provisional) */
 
-.markdown em {
+.markdown .portfolio-project em {
     color: var(--portfolio-accent);
     font-style: normal;
     font-size: 1rem;
+}
+
+.markdown p > em:only-child {
+    font-size: 0.9375rem;
 }
 
 /* 5. Horizontal dividers */
@@ -91,4 +95,13 @@ samp {
 .portfolio-project p {
     margin-top: 0.25rem;
     margin-bottom: 0.25rem;
+}
+
+/* 7. Architecture diagrams */
+
+.markdown img[src$="ArchitectureDiagram.svg"] {
+    display: block;
+    width: 65%;
+    max-width: 450px;
+    margin-inline: auto;
 }
