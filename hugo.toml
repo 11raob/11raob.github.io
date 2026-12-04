@@ -3,7 +3,8 @@
 #title = 'My New Hugo Project'
 
 # General site configuration
-baseURL = 'https://11raob.github.io/'
+#baseURL = 'https://11raob.github.io/'
+baseURL = 'https://raobserver.com/'
 locale = 'en-us'
 title = 'R Bennett | Portfolio'
 theme = 'hugo-book'
