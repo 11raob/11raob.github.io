@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 392" width="540" height="392" role="img" aria-labelledby="t d">
+<title id="t">Network paths on the X1 Carbon</title>
+<desc id="d">FreeBSD prefers wired Ethernet. For wireless traffic, wifibox0 connects to Alpine Linux under bhyve. The guest controls the Intel radio via PCI passthrough and communicates with the Raspberry Pi access point.</desc>
+<rect width="540" height="392" rx="12" fill="#1f2430"/>
+<g stroke="#73d0ff" stroke-width="2" fill="#283241">
+<path d="M174 71V321 M327 45H372"/>
+<rect x="21" y="17" width="306" height="55" rx="7"/>
+<rect x="372" y="17" width="150" height="55" rx="7" stroke="#ffcc66"/>
+<rect x="21" y="117" width="306" height="55" rx="7"/>
+<rect x="21" y="217" width="306" height="55" rx="7"/>
+<rect x="21" y="317" width="498" height="58" rx="7"/>
+</g>
+<g fill="#e6e1cf" font-family="Roboto, sans-serif" font-size="20" text-anchor="middle">
+<text x="174" y="52">FreeBSD · X1 Carbon</text>
+<text x="447" y="40">Ethernet</text><text x="447" y="61" font-size="16" fill="#ffcc66">Preferred</text>
+<text x="174" y="152">Alpine Linux on bhyve</text>
+<text x="174" y="252">Intel Wireless-AC 8265</text>
+<text x="270" y="353">Raspberry Pi 5 · Access point and iperf3 server</text>
+<g fill="#73d0ff" text-anchor="start" font-size="18">
+<text x="190" y="101">wifibox0</text>
+<text x="190" y="201">PCI passthrough</text>
+<text x="190" y="301">Wi-Fi 5 · Channel 36 · 80 MHz</text>
+</g></g></svg>

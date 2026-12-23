@@ -14,6 +14,14 @@ Integrating AsciiDoc rendering into the KDE application ecosystem.
 *Linux · KDE · C++ · AsciiDoc*
 {{< /project >}}
 
+{{< project >}}
+### [Wi-Fi 5 on FreeBSD with Wifibox](/docs/software-engineering/wifibox/)
+
+Improving FreeBSD wireless performance through hardware virtualization, PCI passthrough, and comparative network benchmarking.
+
+*FreeBSD · bhyve · Alpine Linux · Wifibox · iperf3*
+{{< /project >}}
+
 ---
 
 ## Data Analysis & Visualization

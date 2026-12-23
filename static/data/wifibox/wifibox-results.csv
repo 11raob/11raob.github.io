@@ -1,0 +1,10 @@
+device,metric,channel_width_mhz,value,unit,context
+T470s,download,20,54.4,Mbps,reference laptop
+T470s,download,80,211,Mbps,reference laptop
+X1 Carbon,download,80,207,Mbps,Wifibox local iperf3
+X1 Carbon,upload,80,168,Mbps,Wifibox local iperf3
+X1 Carbon,upload_retransmissions,80,59,count,iperf3 sender
+X1 Carbon,file_transfer_low,,2,MB/s,historical range lower bound
+X1 Carbon,file_transfer_high,,3,MB/s,historical range upper bound
+Wireless link,negotiated_tx,20,86.7,Mbps,link rate
+Wireless link,negotiated_tx,80,433.3,Mbps,link rate
