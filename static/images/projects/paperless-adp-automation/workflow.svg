@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="400" viewBox="0 0 660 400" role="img" aria-labelledby="title">
+<title id="title">Paystub import and verification paths</title>
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path fill="#48647a" d="M0 0L6 3L0 6Z"/></marker>
+</defs>
+<rect width="660" height="400" rx="14" fill="#f5f8fb"/>
+<g fill="none" stroke="#48647a" stroke-width="2" marker-end="url(#arrow)">
+<path d="M330 64V94"/>
+<path d="M470 146V195"/>
+<path d="M470 247V279"/>
+<path d="M190 146V320"/>
+<path d="M364 304H325V346H303"/>
+<path d="M488 329V354"/>
+</g>
+<g fill="#e0ebf7">
+<rect x="76" y="94" width="508" height="52" rx="9"/>
+<rect x="328" y="195" width="310" height="52" rx="9"/>
+<rect x="364" y="279" width="248" height="50" rx="9"/>
+</g>
+<rect x="76" y="14" width="508" height="50" rx="9" fill="#193950"/>
+<rect x="16" y="320" width="287" height="52" rx="9" fill="#08675e"/>
+<rect x="352" y="354" width="272" height="38" rx="9" fill="#ffe9c4"/>
+<g font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-size="17" fill="#17354c">
+<text x="330" y="45" fill="white">Read pay date and hash the attachment</text>
+<text x="330" y="126">Does Paperless have this filename and SHA-256?</text>
+<text x="191" y="177" dx="-50">Yes</text>
+<text x="495" y="177">No</text>
+<text x="483" y="227">Stage and submit the PDF</text>
+<text x="488" y="310">API confirms a match?</text>
+<text x="296" y="295">Yes</text>
+<text x="516" y="348">No</text>
+<text x="159" y="352" fill="white">Move email to Processed</text>
+<text x="488" y="379" fill="#714207">Keep email for retry</text>
+</g>
+</svg>

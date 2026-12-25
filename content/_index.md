@@ -22,6 +22,14 @@ Improving FreeBSD wireless performance through hardware virtualization, PCI pass
 *FreeBSD · bhyve · Alpine Linux · Wifibox · iperf3*
 {{< /project >}}
 
+{{< project >}}
+### [Automated Paystub Ingestion with Python and Paperless-ngx](/docs/software-engineering/paperless-adp-automation/)
+
+Naming paystubs by their printed pay date and verifying each archived PDF before moving the source email.
+
+*Python · IMAP · Paperless-ngx · SHA-256 · systemd*
+{{< /project >}}
+
 ---
 
 ## Data Analysis & Visualization
