@@ -6,7 +6,7 @@ description = "How I measured local wireless throughput and verified unattended 
 
 ## Overcoming FreeBSD Wireless Performance Limitations Through Virtualization
 
-*22 December 2026 · ThinkPad X1 Carbon, 6th generation · FreeBSD 15.2-RELEASE*
+*22 December 2026 · Revised 26 December 2026 · ThinkPad X1 Carbon, 6th generation · FreeBSD 15.2-RELEASE*
 
 My laptop already had a Wi-Fi 5 radio. Why were file transfers usually running at just 2–3 MB/s? I wanted to see how much traffic the existing hardware could carry while keeping FreeBSD as my desktop. I also wanted to be able to unplug Ethernet, shut down, and start the laptop somewhere else without having to bring up Wi-Fi by hand.
 
@@ -29,9 +29,9 @@ The negotiated transmit rate rose fivefold. The T470s received data at just unde
 
 On this installation, the native FreeBSD driver exposed only legacy 802.11a/g channels for the Intel Wireless-AC 8265. I used Wifibox to pass the radio through to a small Alpine Linux virtual machine running under bhyve. Alpine handled Wi-Fi association and network address translation. FreeBSD saw a virtual Ethernet interface.
 
-![FreeBSD prefers Ethernet and reaches the Raspberry Pi wirelessly through an Alpine guest and the Intel radio.](/images/projects/wifibox/network.svg)
+![SSH from the trusted network passes through OPNsense and the Raspberry Pi access point to Alpine, which forwards it to FreeBSD over wifibox0.](/images/projects/wifibox/network.svg)
 
-*Figure 1. Wireless network architecture using PCI passthrough and a virtualized Alpine Linux guest under bhyve.*
+*Figure 1. Blue arrows trace outbound traffic to the local test server. Gold arrows trace an inbound SSH connection from the T480 to FreeBSD.*
 
 I used one DHCP client on FreeBSD to manage both routes. Giving Ethernet the lower route metric let me keep the wired connection as the default. For the benchmark, I added a temporary route through the guest specifically for the Pi so that the cable could stay connected.
 
@@ -53,6 +53,14 @@ I powered down, disconnected Ethernet, and started the laptop. At two minutes of
 I also tested cable removal and reconnection. FreeBSD switched to the wireless route and DNS when I unplugged the cable. When I plugged it back in, Ethernet regained priority and wired SSH access returned.
 
 One issue remains open. After a live guest restart, the host lost its virtual address and a DHCP rebind hung. A clean reboot restored service. Cold startup and recovery from a running guest failure deserve separate tests.
+
+## Remote administration over Wi-Fi
+
+Unplugging Ethernet left the X1 Carbon online, but how would I log in remotely? The wireless address belonged to the Alpine guest. FreeBSD’s SSH server listened on the other side of the guest’s network address translation (NAT).
+
+I added an `iptables` rule in Alpine to forward connections from the trusted IPv4 subnet. For traffic arriving on a designated TCP port over Wi-Fi, the rule rewrites the destination address and port to those of the FreeBSD SSH server. OPNsense routes traffic between the trusted and private networks. This required no WAN port forward.
+
+Restarting Wifibox reproduced the address loss described above. After a clean reboot, the forwarding rule was still in place. With Ethernet disconnected, I verified TCP connectivity from a ThinkPad T480 on the trusted network, then logged in to FreeBSD over SSH. FreeBSD handled authentication. I tested this path over IPv4 from the trusted network only.
 
 ## How I would isolate the effect
 
