@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1305" viewBox="0 0 1200 1305" role="img" aria-labelledby="title desc"><title id="title">Physical disk and partition layout</title><desc id="desc">Sector order on the Kingston NVMe. Armbian shares p1 and occupies p10 and p11 between swap and p7.</desc>
+<rect x="0" y="0" width="1200" height="1305" rx="0" fill="#191f2c" stroke="none" stroke-width="2"/>
+<text x="45" y="54" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="700" text-anchor="start">THINKPAD T470s    /    ARMBIAN    +    DEBIAN FORKY</text>
+<text x="1155" y="54" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="700" text-anchor="end">01    /    04</text>
+<text x="43" y="121" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="48" font-weight="700" text-anchor="start">Physical disk and partition layout</text>
+<text x="46" y="174" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="24" font-weight="400" text-anchor="start">Kingston SNVS500G   •   465.8 GiB   •   GPT</text>
+<text x="1154" y="174" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="end">/dev/nvme0n1</text>
+<rect x="44" y="210" width="49" height="60" rx="11" fill="#0a304f" stroke="#9bd5ff" stroke-width="2"/>
+<text x="68.5" y="248" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p1</text>
+<rect x="97" y="210" width="48" height="60" rx="11" fill="#202b3c" stroke="#385675" stroke-width="2"/>
+<text x="121.0" y="248" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p2</text>
+<rect x="149" y="210" width="71" height="60" rx="11" fill="#202b3c" stroke="#385675" stroke-width="2"/>
+<text x="184.5" y="248" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p5</text>
+<rect x="224" y="210" width="58" height="60" rx="11" fill="#202b3c" stroke="#385675" stroke-width="2"/>
+<text x="253.0" y="248" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p9</text>
+<rect x="286" y="210" width="70" height="60" rx="11" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="321.0" y="248" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p10</text>
+<rect x="360" y="210" width="172" height="60" rx="11" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="446.0" y="248" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p11</text>
+<rect x="536" y="210" width="53" height="60" rx="11" fill="#202b3c" stroke="#385675" stroke-width="2"/>
+<text x="562.5" y="248" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p7</text>
+<rect x="593" y="210" width="205" height="60" rx="11" fill="#202b3c" stroke="#385675" stroke-width="2"/>
+<text x="695.5" y="248" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p8</text>
+<rect x="802" y="210" width="204" height="60" rx="11" fill="#202b3c" stroke="#385675" stroke-width="2"/>
+<text x="904.0" y="248" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p6</text>
+<rect x="1010" y="210" width="89" height="60" rx="11" fill="#202b3c" stroke="#385675" stroke-width="2"/>
+<text x="1054.5" y="248" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p3</text>
+<rect x="1103" y="210" width="49" height="60" rx="11" fill="#202b3c" stroke="#385675" stroke-width="2"/>
+<text x="1127.5" y="248" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="middle">p4</text>
+<text x="46" y="308" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="20" font-weight="400" text-anchor="start">Physical sector order   →   widths are schematic</text>
+<text x="1154" y="308" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="700" text-anchor="end">p10 and p11 occupy the former gap</text>
+<text x="65" y="367" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="700" text-anchor="start">DEVICE</text>
+<text x="203" y="367" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="700" text-anchor="start">SIZE</text>
+<text x="398" y="367" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="700" text-anchor="start">FORMAT</text>
+<text x="624" y="367" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="18" font-weight="700" text-anchor="start">ROLE</text>
+<rect x="44" y="383" width="1112" height="42" rx="6" fill="#0a304f" stroke="none" stroke-width="2"/>
+<text x="65" y="412" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p1</text>
+<text x="203" y="412" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">100 MiB</text>
+<text x="398" y="412" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">FAT32</text>
+<text x="624" y="412" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Shared EFI  ·  /efi on demand</text>
+<rect x="44" y="427" width="1112" height="42" rx="6" fill="#202b3c" stroke="none" stroke-width="2"/>
+<text x="65" y="456" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p2</text>
+<text x="203" y="456" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">16 MiB</text>
+<text x="398" y="456" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Reserved</text>
+<text x="624" y="456" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Microsoft reserved partition</text>
+<rect x="44" y="471" width="1112" height="42" rx="6" fill="#222f42" stroke="none" stroke-width="2"/>
+<text x="65" y="500" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p5</text>
+<text x="203" y="500" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">23.3 GiB</text>
+<text x="398" y="500" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">ext4</text>
+<text x="624" y="500" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Existing Linux filesystem</text>
+<rect x="44" y="515" width="1112" height="42" rx="6" fill="#202b3c" stroke="none" stroke-width="2"/>
+<text x="65" y="544" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p9</text>
+<text x="203" y="544" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">14.9 GiB</text>
+<text x="398" y="544" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">swap</text>
+<text x="624" y="544" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Existing Linux swap (unencrypted)</text>
+<rect x="44" y="559" width="1112" height="42" rx="6" fill="#3b3227" stroke="none" stroke-width="2"/>
+<text x="65" y="588" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p10</text>
+<text x="203" y="588" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">2.0 GiB</text>
+<text x="398" y="588" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">ext4</text>
+<text x="624" y="588" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">ARMBIAN-BOOT  ·  /boot</text>
+<rect x="44" y="603" width="1112" height="42" rx="6" fill="#3b3227" stroke="none" stroke-width="2"/>
+<text x="65" y="632" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p11</text>
+<text x="203" y="632" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">93.7 GiB</text>
+<text x="398" y="632" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">LUKS2</text>
+<text x="624" y="632" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">ARMBIAN-LUKS  ·  Encrypted root</text>
+<rect x="44" y="647" width="1112" height="42" rx="6" fill="#222f42" stroke="none" stroke-width="2"/>
+<text x="65" y="676" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p7</text>
+<text x="203" y="676" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">4.7 GiB</text>
+<text x="398" y="676" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">ext4</text>
+<text x="624" y="676" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Existing Linux filesystem</text>
+<rect x="44" y="691" width="1112" height="42" rx="6" fill="#202b3c" stroke="none" stroke-width="2"/>
+<text x="65" y="720" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p8</text>
+<text x="203" y="720" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">137.5 GiB</text>
+<text x="398" y="720" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">ext4</text>
+<text x="624" y="720" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">DATA  ·  /data (unencrypted)</text>
+<rect x="44" y="735" width="1112" height="42" rx="6" fill="#222f42" stroke="none" stroke-width="2"/>
+<text x="65" y="764" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p6</text>
+<text x="203" y="764" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">138.5 GiB</text>
+<text x="398" y="764" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">ext4</text>
+<text x="624" y="764" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Existing Linux filesystem</text>
+<rect x="44" y="779" width="1112" height="42" rx="6" fill="#202b3c" stroke="none" stroke-width="2"/>
+<text x="65" y="808" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p3</text>
+<text x="203" y="808" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">50.5 GiB</text>
+<text x="398" y="808" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">ext4</text>
+<text x="624" y="808" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Existing Linux filesystem</text>
+<rect x="44" y="823" width="1112" height="42" rx="6" fill="#222f42" stroke="none" stroke-width="2"/>
+<text x="65" y="852" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">p4</text>
+<text x="203" y="852" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">604 MiB</text>
+<text x="398" y="852" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">NTFS</text>
+<text x="624" y="852" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Hidden diagnostics partition</text>
+<text x="600" y="921" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" text-anchor="middle">How the encrypted partition becomes the root filesystem</text>
+<rect x="45.0" y="954" width="276" height="93" rx="22" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="183" y="992" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">p11</text>
+<text x="183" y="1025" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">LUKS2 container</text>
+<rect x="394.0" y="954" width="410" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="599" y="992" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Unlocked device</text>
+<text x="599" y="1025" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">/dev/mapper/armbian-root</text>
+<rect x="876.0" y="954" width="280" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="1016" y="992" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Btrfs</text>
+<text x="1016" y="1025" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">@  mounted at  /</text>
+<path d="M328 1000 h57 m-9 -8 l9 8 l-9 8" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M811 1000 h57 m-9 -8 l9 8 l-9 8" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M46 1093 H1154" stroke="#385675" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="46" y="1136" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="25" font-weight="700" text-anchor="start">Two new partitions, nine existing partitions preserved</text>
+<text x="46" y="1174" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">p10 spans sectors 80,318,464–84,512,767.  p11 spans 84,512,768–281,044,991.</text>
+<text x="46" y="1207" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">The ESP holds EFI loaders; the kernel and initramfs reside on unencrypted ext4 /boot.</text>
+<text x="46" y="1240" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22">Only p11 is encrypted. The ESP, /boot, shared DATA, and disk swap remain outside LUKS2.</text>
+</svg>

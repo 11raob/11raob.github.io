@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1405" viewBox="0 0 1200 1405" role="img" aria-labelledby="title desc"><title id="title">Storage write pipeline</title><desc id="desc">On the ThinkPad T470s, rsync copies the live Armbian system. Btrfs compresses eligible file data and computes checksums before dm-crypt encrypts root writes. The separate ext4 boot partition bypasses encryption. Both paths reach the same Kingston SSD.</desc>
+<rect x="0" y="0" width="1200" height="1405" rx="0" fill="#191f2c" stroke="none" stroke-width="2"/>
+<text x="45" y="54" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="700" text-anchor="start">THINKPAD T470s    /    ARMBIAN    +    DEBIAN FORKY</text>
+<text x="1155" y="54" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="700" text-anchor="end">04    /    04</text>
+<text x="43" y="121" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="48" font-weight="700" text-anchor="start">Storage write pipeline</text>
+<text x="46" y="171" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="25" font-weight="400" text-anchor="start">The kernel can process earlier writes while rsync continues copying files.</text>
+<rect x="199.0" y="211" width="802" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="600" y="249" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">rsync   •   Live system to /mnt/armbian</text>
+<text x="600" y="282" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">The destination mount point determines the write path.</text>
+<path d="M600 304 V334 M385 353 Q385 334 404 334 H970 Q989 334 989 353" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M385 353 V376 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M989 353 V376 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="45" y="380" width="680" height="448" rx="26" fill="#202b3c" stroke="#385675" stroke-width="2"/>
+<text x="385" y="427" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="30" font-weight="700" text-anchor="middle">Btrfs   /   Encrypted root</text>
+<text x="385" y="463" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="middle">ARMBIAN-ROOT     •     /dev/mapper/armbian-root</text>
+<rect x="80.0" y="495" width="610" height="93" rx="22" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="385" y="533" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Zstandard  •  Level 3</text>
+<text x="385" y="566" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Compress eligible file data before encryption.</text>
+<path d="M385 588 V629 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="80.0" y="633" width="610" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="385" y="671" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">CRC32C checksums</text>
+<text x="385" y="704" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Checksum the stored form of protected data.</text>
+<text x="385" y="765" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="middle">New files inheriting +C skip data compression</text>
+<text x="385" y="794" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="middle">and checksums. Their writes still use dm-crypt.</text>
+<path d="M385 828 V876 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="45.0" y="880" width="680" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="385" y="918" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">dm-crypt   •   AES-XTS</text>
+<text x="385" y="951" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Encrypt blocks using the key from the unlocked LUKS2 volume.</text>
+<rect x="817" y="380" width="344" height="213" rx="23" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="989" y="427" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="29" font-weight="700" text-anchor="middle">ext4   /   Boot</text>
+<text x="989" y="466" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="24" font-weight="700" text-anchor="middle">/boot</text>
+<text x="989" y="515" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Kernel and GRUB files</text>
+<text x="989" y="547" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="middle">stay outside LUKS2.</text>
+<path d="M989 593 V1032 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M385 973 V1032 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="45" y="1036" width="1116" height="126" rx="24" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="385" y="1080" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="25" font-weight="700" text-anchor="middle">p11   •   Encrypted blocks</text>
+<text x="989" y="1080" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="25" font-weight="700" text-anchor="middle">p10   •   Boot files</text>
+<path d="M75 1100 H1130" stroke="#385675" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="603" y="1140" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" text-anchor="middle">Kingston SNVS500G   /   NVMe SSD</text>
+<text x="219" y="1237" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="38" font-weight="700" text-anchor="middle">9.05 GiB</text>
+<text x="219" y="1273" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Logical data transferred</text>
+<text x="600" y="1237" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="38" font-weight="700" text-anchor="middle">68.688 s</text>
+<text x="600" y="1273" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Elapsed time for rsync</text>
+<text x="981" y="1237" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="38" font-weight="700" text-anchor="middle">4.78 GiB</text>
+<text x="981" y="1273" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="middle">Btrfs data space used</text>
+<text x="600" y="1327" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Final sync was not timed. Transfer includes /boot; Btrfs data space excludes it.</text>
+<text x="600" y="1360" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="21" text-anchor="middle">Sparse files and compression affect the figures; these are not a measured compression ratio.</text>
+</svg>

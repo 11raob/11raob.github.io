@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1595" viewBox="0 0 1200 1595" role="img" aria-labelledby="title desc"><title id="title">Btrfs subvolume architecture</title><desc id="desc">Verified on 1 January 2027: 18 siblings under ID 5, nested root snapshot store ID 276 and recreated home snapshot store ID 288. Amber identifies four verified NOCOW directory policies.</desc>
+<rect x="0" y="0" width="1200" height="1595" rx="0" fill="#191f2c" stroke="none" stroke-width="2"/>
+<text x="45" y="54" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="700" text-anchor="start">THINKPAD T470s    /    ARMBIAN    +    DEBIAN FORKY</text>
+<text x="1155" y="54" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="700" text-anchor="end">02    /    04</text>
+<text x="43" y="121" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="48" font-weight="700" text-anchor="start">Btrfs subvolume architecture</text>
+<text x="45" y="172" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" text-anchor="start">ARMBIAN-ROOT   /   93.70 GiB    •    LUKS2    •    Zstandard level 3</text>
+<rect x="317.0" y="209" width="566" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="600" y="247" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Btrfs top level  ·  ID 5</text>
+<text x="600" y="280" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">18 direct children  •  2 verified nested stores</text>
+<path d="M600 302 V330 M53 1238 V349 Q53 330 72 330 H618 Q637 330 637 349 V1238" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M53 401 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="53" cy="401" r="4" fill="#93a9c1"/>
+<rect x="81" y="365" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="98" y="394" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@</text>
+<text x="98" y="421" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/</text>
+<text x="554" y="394" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">256</text>
+<path d="M117 437 v42 q0 12 12 12 h18" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="147" y="456" width="426" height="69" rx="15" fill="#202b3c" stroke="#9bd5ff" stroke-width="1.6"/>
+<text x="164" y="484" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="start">@/.snapshots</text>
+<text x="164" y="510" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start">Verified child of @</text>
+<text x="554" y="484" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" text-anchor="end">276</text>
+<path d="M53 580 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="53" cy="580" r="4" fill="#93a9c1"/>
+<rect x="81" y="544" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="98" y="573" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@root</text>
+<text x="98" y="600" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/root</text>
+<text x="554" y="573" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">258</text>
+<path d="M53 674 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="53" cy="674" r="4" fill="#93a9c1"/>
+<rect x="81" y="638" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="98" y="667" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@opt</text>
+<text x="98" y="694" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/opt</text>
+<text x="554" y="667" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">260</text>
+<path d="M53 768 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="53" cy="768" r="4" fill="#93a9c1"/>
+<rect x="81" y="732" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="98" y="761" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@srv</text>
+<text x="98" y="788" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/srv</text>
+<text x="554" y="761" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">261</text>
+<path d="M53 862 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="53" cy="862" r="4" fill="#93a9c1"/>
+<rect x="81" y="826" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="98" y="855" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@usr@local</text>
+<text x="98" y="882" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/usr/local</text>
+<text x="554" y="855" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">262</text>
+<path d="M53 956 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="53" cy="956" r="4" fill="#93a9c1"/>
+<rect x="81" y="920" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="98" y="949" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@opt</text>
+<text x="98" y="976" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/opt</text>
+<text x="554" y="949" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">263</text>
+<path d="M53 1050 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="53" cy="1050" r="4" fill="#93a9c1"/>
+<rect x="81" y="1014" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="98" y="1043" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@cache</text>
+<text x="98" y="1070" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/cache</text>
+<text x="554" y="1043" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">265</text>
+<path d="M53 1144 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="53" cy="1144" r="4" fill="#93a9c1"/>
+<rect x="81" y="1108" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="98" y="1137" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@tmp</text>
+<text x="98" y="1164" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/tmp</text>
+<text x="554" y="1137" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">266</text>
+<path d="M53 1238 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="53" cy="1238" r="4" fill="#93a9c1"/>
+<rect x="81" y="1202" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="98" y="1231" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@crash</text>
+<text x="98" y="1258" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/crash</text>
+<text x="554" y="1231" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">267</text>
+<path d="M637 401 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="637" cy="401" r="4" fill="#93a9c1"/>
+<rect x="665" y="365" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="682" y="394" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@home</text>
+<text x="682" y="421" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/home</text>
+<text x="1138" y="394" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">257</text>
+<path d="M701 437 v42 q0 12 12 12 h18" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="731" y="456" width="426" height="69" rx="15" fill="#202b3c" stroke="#9bd5ff" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="748" y="484" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="21" font-weight="700" text-anchor="start">@home/.snapshots</text>
+<text x="748" y="510" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start">Recreated child of @home</text>
+<text x="1137" y="484" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">288</text>
+<path d="M637 580 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="637" cy="580" r="4" fill="#93a9c1"/>
+<rect x="665" y="544" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="682" y="573" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@spool</text>
+<text x="682" y="600" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/spool</text>
+<text x="1138" y="573" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">268</text>
+<path d="M637 674 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="637" cy="674" r="4" fill="#93a9c1"/>
+<rect x="665" y="638" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="682" y="667" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@lib@docker</text>
+<text x="682" y="694" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/lib/docker</text>
+<text x="1138" y="667" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">269</text>
+<path d="M637 768 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="637" cy="768" r="4" fill="#93a9c1"/>
+<rect x="665" y="732" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="682" y="761" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@lib@containerd</text>
+<text x="682" y="788" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/lib/containerd</text>
+<text x="1138" y="761" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">270</text>
+<path d="M637 862 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="637" cy="862" r="4" fill="#93a9c1"/>
+<rect x="665" y="826" width="492" height="72" rx="17" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="682" y="855" fill="#9bd5ff" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@lib@flatpak</text>
+<text x="682" y="882" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/lib/flatpak</text>
+<text x="1138" y="855" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">271</text>
+<path d="M637 956 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="637" cy="956" r="4" fill="#93a9c1"/>
+<rect x="665" y="920" width="492" height="72" rx="17" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="682" y="949" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@log</text>
+<text x="682" y="976" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/log</text>
+<text x="1138" y="949" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">264</text>
+<text x="1138" y="976" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="700" text-anchor="end">+C</text>
+<path d="M637 1050 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="637" cy="1050" r="4" fill="#93a9c1"/>
+<rect x="665" y="1014" width="492" height="72" rx="17" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="682" y="1043" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@lib@libvirt@images</text>
+<text x="682" y="1070" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/lib/libvirt/images</text>
+<text x="1138" y="1043" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">272</text>
+<text x="1138" y="1070" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="700" text-anchor="end">+C</text>
+<path d="M637 1144 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="637" cy="1144" r="4" fill="#93a9c1"/>
+<rect x="665" y="1108" width="492" height="72" rx="17" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="682" y="1137" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@lib@mysql</text>
+<text x="682" y="1164" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/lib/mysql</text>
+<text x="1138" y="1137" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">273</text>
+<text x="1138" y="1164" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="700" text-anchor="end">+C</text>
+<path d="M637 1238 h28" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="637" cy="1238" r="4" fill="#93a9c1"/>
+<rect x="665" y="1202" width="492" height="72" rx="17" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="682" y="1231" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="22" font-weight="700" text-anchor="start">@var@lib@postgresql</text>
+<text x="682" y="1258" fill="#f2f5ff" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="400" text-anchor="start">/var/lib/postgresql</text>
+<text x="1138" y="1231" fill="#bfccdc" font-family="DejaVu Sans Mono,monospace" font-size="18" font-weight="400" text-anchor="end">274</text>
+<text x="1138" y="1258" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="700" text-anchor="end">+C</text>
+<path d="M45 1310 H1155" stroke="#385675" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="46" y="1355" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="26" font-weight="700" text-anchor="start">Snapshot boundaries</text>
+<text x="46" y="1394" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" text-anchor="start">A snapshot of @ includes /var/lib/dpkg. It skips every other subvolume shown here.</text>
+<text x="46" y="1428" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Each nested .snapshots store stays outside snapshots of its parent.</text>
+<text x="46" y="1490" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="25" font-weight="700" text-anchor="start">+C    Four verified exceptions</text>
+<text x="46" y="1529" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">New files in amber directories inherit NOCOW. Their data skips compression and checksums.</text>
+<text x="46" y="1562" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">LUKS2 encryption covers all Btrfs data, including the +C exceptions.</text>
+</svg>

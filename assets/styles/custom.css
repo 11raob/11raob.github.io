@@ -123,3 +123,32 @@ samp {
 }
 
 */
+
+/* 10. GitHub repository link */
+
+a.portfolio-github {
+    float: right;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-inline-start: 1rem;
+    color: #ffcc66;
+    border-radius: 4px;
+    transition: color 150ms ease;
+}
+
+a.portfolio-github:visited {
+    color: #ffcc66;
+}
+
+a.portfolio-github:hover,
+a.portfolio-github:focus-visible {
+    color: #73d0ff;
+}
+
+a.portfolio-github:focus-visible {
+    outline: 2px solid #73d0ff;
+    outline-offset: 2px;
+}

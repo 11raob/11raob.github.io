@@ -23,6 +23,14 @@ Improving FreeBSD wireless performance through hardware virtualization, PCI pass
 {{< /project >}}
 
 {{< project >}}
+### [Encrypted Linux Deployment with LUKS2 and Btrfs](/docs/software-engineering/t470s-armbian/)
+
+Engineering an encrypted, rollback-aware Linux installation with custom snapshot boundaries and independently validated boot paths.
+
+*Linux · Debian · Armbian · LUKS2 · Btrfs · Snapper · UEFI · GRUB*
+{{< /project >}}
+
+{{< project >}}
 ### [Automated Paystub Ingestion with Python and Paperless-ngx](/docs/software-engineering/paperless-adp-automation/)
 
 Naming paystubs by their printed pay date and verifying each archived PDF before moving the source email.

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1602" viewBox="0 0 1200 1602" role="img" aria-labelledby="title desc"><title id="title">Boot and recovery paths</title><desc id="desc">Normal boot through Debian GRUB and independent firmware BootNext validated, as was temporary snapshot 12 boot and return to normal root. Permanent restore remains untested.</desc>
+<rect x="0" y="0" width="1200" height="1602" rx="0" fill="#191f2c" stroke="none" stroke-width="2"/>
+<text x="45" y="54" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="19" font-weight="700" text-anchor="start">THINKPAD T470s    /    ARMBIAN    +    DEBIAN FORKY</text>
+<text x="1155" y="54" fill="#ffcc70" font-family="DejaVu Sans Mono,monospace" font-size="20" font-weight="700" text-anchor="end">03    /    04</text>
+<text x="43" y="121" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="48" font-weight="700" text-anchor="start">Boot and recovery paths</text>
+<text x="45" y="170" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="23" font-weight="400" text-anchor="start">Normal boot and temporary snapshot recovery verified; permanent restore deferred</text>
+<rect x="335.0" y="204" width="530" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="600" y="242" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">ThinkPad UEFI</text>
+<text x="600" y="275" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Shared EFI System Partition on p1</text>
+<path d="M600 297 v22 M310 337 q0 -18 18 -18 H872 q18 0 18 18" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M310 337 V354 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M890 337 V354 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="55.0" y="358" width="510" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="310" y="396" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Debian GRUB</text>
+<text x="310" y="429" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Chainload Armbian’s EFI loader.</text>
+<rect x="635.0" y="358" width="510" height="93" rx="22" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="890" y="396" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">UEFI  ·  Direct entry</text>
+<text x="890" y="429" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">BootNext verified; F12 not tested.</text>
+<path d="M310 451 v8 q0 16 16 16 H874 q16 0 16 -16 v-8" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M600 475 V507 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="175.0" y="511" width="850" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="600" y="549" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Armbian GRUB</text>
+<text x="600" y="582" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Choose a root and load the kernel and initramfs from p10.</text>
+<path d="M600 604 V641 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="175.0" y="645" width="850" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="600" y="683" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Unlock p11 with the LUKS2 passphrase</text>
+<text x="600" y="716" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">The initramfs opens /dev/mapper/armbian-root.</text>
+<path d="M600 738 v22 M310 778 q0 -18 18 -18 H872 q18 0 18 18" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M310 778 V795 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M890 778 V795 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="55.0" y="799" width="510" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="310" y="837" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Normal boot</text>
+<text x="310" y="870" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Mount @ (ID 256) read-write.</text>
+<rect x="635.0" y="799" width="510" height="93" rx="22" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="890" y="837" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Snapshot boot · 12 verified</text>
+<text x="890" y="870" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Mount @/.snapshots/N/snapshot read-only.</text>
+<path d="M310 892 V933 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M890 892 V933 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="55.0" y="937" width="510" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="310" y="975" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Armbian and Hyprland</text>
+<text x="310" y="1008" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Mount the other subvolumes by name.</text>
+<rect x="635.0" y="937" width="510" height="93" rx="22" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="890" y="975" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Test in a RAM overlay</text>
+<text x="890" y="1008" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Live /home writable; /boot read-only.</text>
+<path d="M890 1030 V1069 m-8 -9 l8 9 l8 -9" stroke="#ffcc70" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="635.0" y="1073" width="510" height="93" rx="22" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="890" y="1111" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Restore this root?</text>
+<text x="890" y="1144" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Choose how to return to normal boot.</text>
+<path d="M890 1166 v24 H328 q-18 0 -18 18" stroke="#93a9c1" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M310 1208 V1226 m-8 -9 l8 9 l8 -9" stroke="#93a9c1" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<path d="M890 1190 V1226 m-8 -9 l8 9 l8 -9" stroke="#ffcc70" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<rect x="55.0" y="1230" width="510" height="93" rx="22" fill="#0a304f" stroke="#385675" stroke-width="2"/>
+<text x="310" y="1268" fill="#9bd5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">No  ·  Reboot (verified)</text>
+<text x="310" y="1301" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">Return to normal @ without restoring.</text>
+<rect x="635.0" y="1230" width="510" height="93" rx="22" fill="#3b3227" stroke="#ffcc70" stroke-width="2"/>
+<text x="890" y="1268" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Yes  ·  Restore (untested)</text>
+<text x="890" y="1301" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="21" font-weight="400" text-anchor="middle">armbian-snapshot restore N</text>
+<path d="M46 1350 H1154" stroke="#385675" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<text x="46" y="1393" fill="#ffcc70" font-family="Arial,Liberation Sans,sans-serif" font-size="25" font-weight="700" text-anchor="start">Permanent restoration: inspected, not performed</text>
+<text x="46" y="1431" fill="#f2f5ff" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">Armbian replaces @ with a writable snapshot copy, retains the old root, and moves .snapshots back.</text>
+<text x="46" y="1464" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22" font-weight="400" text-anchor="start">It can synchronize /boot if a complete copy exists; root and boot changes are not atomic.</text>
+<text x="46" y="1497" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22">Separate data mounts remain live; a root snapshot is not an independent backup.</text>
+<text x="46" y="1530" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22">Normal 7.4.0-edge-x86 boot through Debian GRUB verified on 1 January 2027.</text>
+<text x="46" y="1563" fill="#bfccdc" font-family="Arial,Liberation Sans,sans-serif" font-size="22">Test permanent restoration on a disposable clone with matching boot files and modules.</text>
+</svg>
